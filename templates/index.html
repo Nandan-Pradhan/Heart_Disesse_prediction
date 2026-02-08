@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Heart Disease Prediction</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background: linear-gradient(135deg, #ff6b6b, #f06595);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: #ffffff;
+            width: 420px;
+            padding: 25px 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+        }
+
+        h2 {
+            text-align: center;
+            color: #dc3545;
+            margin-bottom: 10px;
+        }
+
+        p {
+            text-align: center;
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        label {
+            grid-column: span 2;
+            font-size: 13px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        input {
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 13px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #dc3545;
+        }
+
+        button {
+            grid-column: span 2;
+            margin-top: 15px;
+            padding: 10px;
+            font-size: 16px;
+            background: #dc3545;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #c82333;
+        }
+
+        footer {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>❤️ Heart Disease Prediction</h2>
+    <p>Enter patient medical details to predict heart disease risk</p>
+
+    <form action="/process" method="post">
+
+        <input type="number" name="age" placeholder="Age" required>
+        <input type="number" name="sex" placeholder="Sex (1=Male, 0=Female)" required>
+
+        <input type="number" name="cp" placeholder="Chest Pain Type (0–3)" required>
+        <input type="number" name="trestbps" placeholder="Resting BP" required>
+
+        <input type="number" name="chol" placeholder="Cholesterol" required>
+        <input type="number" name="fbs" placeholder="Fasting Blood Sugar" required>
+
+        <input type="number" name="restecg" placeholder="Rest ECG (0–2)" required>
+        <input type="number" name="thalach" placeholder="Max Heart Rate" required>
+
+        <input type="number" name="exang" placeholder="Exercise Angina (1/0)" required>
+        <input type="number" step="any" name="oldpeak" placeholder="ST Depression" required>
+
+        <input type="number" name="slope" placeholder="Slope (0–2)" required>
+        <input type="number" name="ca" placeholder="Major Vessels (0–3)" required>
+
+        <input type="number" name="thal" placeholder="Thal (0/1/2)" required>
+
+        <button type="submit">Predict Heart Disease</button>
+    </form>
+
+    <footer>
+        ML-Powered Healthcare Prediction System
+    </footer>
+</div>
+
+</body>
+</html>
